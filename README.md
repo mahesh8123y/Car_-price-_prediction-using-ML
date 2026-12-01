@@ -1,0 +1,1 @@
+A Machine Learning-based Car Price Prediction system that estimates car prices based on vehicle features. The project demonstrates data preprocessing, exploratory data analysis, regression modeling, and model evaluation using Python.
